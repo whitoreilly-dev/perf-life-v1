@@ -843,3 +843,133 @@ h4 { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
   .reveal { opacity: 1; transform: none; transition: none; }
   * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* ═══════════════════════════════════════════
+   V1 ENHANCED INTERACTIONS — Navy Authority
+   Character: precise, geometric, confident
+   ═══════════════════════════════════════════ */
+
+/* Walker — hide pre-animation via fill-mode */
+.hero__walker { animation-fill-mode: both; }
+
+/* Hero buttons — white primary stands out on navy bg */
+.hero .btn--primary {
+  background: var(--white);
+  color: var(--blue);
+  border-color: var(--white);
+}
+.hero .btn--primary:hover {
+  background: var(--blue-xpale);
+  border-color: var(--blue-xpale);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+}
+.hero .btn--outline {
+  border-color: rgba(255,255,255,0.55);
+}
+.hero .btn--outline:hover {
+  border-color: var(--white);
+  background: rgba(255,255,255,0.1);
+}
+
+/* Nav — underline sweep on links */
+.nav__links a {
+  position: relative;
+  padding-bottom: 2px;
+}
+.nav__links a::after {
+  content: '';
+  position: absolute;
+  bottom: -1px; left: 0;
+  width: 0; height: 2px;
+  background: var(--blue-mid);
+  transition: width 0.22s ease;
+}
+.nav__links a:hover::after { width: 100%; }
+.nav__links a:hover { color: var(--ink); }
+
+/* Card — lift + blue shadow + left accent line slides in */
+.card {
+  border-left: 3px solid transparent;
+  transition: box-shadow 0.22s ease, transform 0.22s ease,
+              border-left-color 0.22s ease, border-color 0.22s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 32px rgba(30,63,122,0.13);
+  border-left-color: var(--blue-mid);
+  border-color: var(--blue-pale);
+}
+.card:hover .card__icon {
+  background: var(--blue-mid);
+  transition: background 0.22s;
+}
+
+/* Buttons — lift + directional shadow */
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 18px rgba(30,63,122,0.35);
+}
+.btn--outline-dark {
+  transition: background 0.22s, color 0.22s, border-color 0.22s,
+              transform 0.22s, box-shadow 0.22s;
+}
+.btn--outline-dark:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(30,63,122,0.2);
+}
+
+/* Framework items — left stripe deepens + content shifts */
+.framework-item {
+  transition: border-left-color 0.22s ease, background 0.22s ease,
+              padding-left 0.22s ease;
+}
+.framework-item:hover {
+  border-left-color: var(--blue);
+  background: var(--blue-xpale);
+  padding-left: 2rem;
+}
+.section--stone .framework-item:hover { background: var(--blue-pale); }
+
+/* Testimonials — accent deepens on hover */
+.testimonial {
+  transition: border-left-color 0.22s, background 0.22s;
+}
+.testimonial:hover {
+  border-left-color: var(--blue-mid);
+  background: var(--blue-xpale);
+}
+.section--stone .testimonial:hover { background: var(--stone-deep); }
+
+/* Footer links — nudge right */
+.footer__col a {
+  display: inline-block;
+  transition: color 0.18s, padding-left 0.18s;
+}
+.footer__col a:hover {
+  color: var(--white);
+  padding-left: 5px;
+}
+
+/* Pricing cards — border highlight */
+.pricing-card {
+  transition: border-color 0.22s, box-shadow 0.22s, transform 0.22s;
+}
+.pricing-card:hover {
+  border-color: var(--blue-mid);
+  box-shadow: 0 8px 28px rgba(30,63,122,0.1);
+  transform: translateY(-3px);
+}
+
+/* Product cards — consistent with card system */
+.product-card {
+  transition: border-color 0.22s, box-shadow 0.22s, transform 0.22s;
+}
+.product-card:hover {
+  border-color: var(--blue-pale);
+  box-shadow: 0 10px 32px rgba(30,63,122,0.12);
+  transform: translateY(-4px);
+}
+
+/* Stagger reveal delays for consecutive sibling reveals */
+.reveal { transition-delay: 0ms; }
+.reveal.visible { transition: opacity 0.5s ease, transform 0.5s ease; }

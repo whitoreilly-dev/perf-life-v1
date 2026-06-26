@@ -11,6 +11,8 @@
   --stone-deep: #E0D9CE;
   --ink:        #1A1A1A;
   --ink-2:      #5C5750;
+  --icon-sw:    1.5;
+  --icon-lc:    square;
   --blue:       #1E3F7A;
   --blue-mid:   #3563B4;
   --blue-pale:  #C4D6EE;
@@ -389,15 +391,16 @@ h4 { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
   border-color: var(--stone-deep);
 }
 .card__icon {
-  width: 36px;
-  height: 36px;
-  background: var(--blue-xpale);
-  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  background: var(--blue);
+  border-radius: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1rem;
+  color: var(--white);
   flex-shrink: 0;
+  font-size: 0;
 }
 .card p { color: var(--ink-2); font-size: 0.975rem; }
 .card a {

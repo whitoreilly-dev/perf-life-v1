@@ -403,7 +403,7 @@ h4 { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
   font-size: 0;
 }
 .card p { color: var(--ink-2); font-size: 0.975rem; }
-.card a {
+.card a:not(.btn) {
   margin-top: auto;
   font-size: 0.875rem;
   font-weight: 600;
@@ -412,7 +412,7 @@ h4 { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
   align-items: center;
   gap: 0.3rem;
 }
-.card a:hover { color: var(--blue); }
+.card a:not(.btn):hover { color: var(--blue); }
 
 /* ── Stat strip ── */
 .stat-strip {
